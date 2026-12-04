@@ -15,7 +15,7 @@
 }
 
 body {
-    background: url('https://snnxwww.github.io/snows-layoutsales/CSS/449449/bg.jpg');
+    background: url('http://snnxwww.github.io/snows-layoutsales/CSS/449449/goutham-krishna-h5wvMCdOV3w-unsplash.jpg');
     background-attachment: fixed;
     background-size: cover;
 }
@@ -32,10 +32,10 @@ body {
 
 .topbar {
     background: #a4ac86;
-    color: #e8ece3;
+    color: #536041;
 }
 .topbar a {
-    color: #e8ece3 !important;
+    color: #536041 !important;
     transition: 0.4s
 }
 .topbar a:hover {
@@ -479,63 +479,13 @@ input:hover, .button:hover, select:hover, textarea:hover {
     filter: drop-shadow(1px 1px 4px #cdc1bc)
 }
 
-.opacity-5 {
-    opacity: 5%;
+.sidebar h3 {
+    font-size: 16px;
 }
-.opacity-10 {
-    opacity: 10%;
+a[href="./chat.php"] {
+    font-size: 10px;
 }
-.opacity-15 {
-    opacity: 15%;
-}
-.opacity-20 {
-    opacity: 20%;
-}
-.opacity-25 {
-    opacity: 25%;
-}
-.opacity-30 {
-    opacity: 30%;
-}
-.opacity-35 {
-    opacity: 35%;
-}
-.opacity-40 {
-    opacity: 40%;
-}
-.opacity-45 {
-    opacity: 45%;
-}
-.opacity-50 {
-    opacity: 50%;
-}
-.opacity-55 {
-    opacity: 55%;
-}
-.opacity-60 {
-    opacity: 60%;
-}
-.opacity-65 {
-    opacity: 65%;
-}
-.opacity-70 {
-    opacity: 70%;
-}
-.opacity-75 {
-    opacity: 75%;
-}
-.opacity-80 {
-    opacity: 80%;
-}
-.opacity-85 {
-    opacity: 85%;
-}
-.opacity-90 {
-    opacity: 90%;
-}
-.opacity-95 {
-    opacity: 95%;
-}
-.opacity-100 {
-    opacity: 100%;
+input[name="togglechat"] {
+    margin-left: -7px !important;
+    font-size: 10px !important;;
 }
