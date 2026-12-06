@@ -12,6 +12,7 @@
     border: none !important;
     box-shadow: none !important;
     text-shadow: none !important;
+    cursor: url('https://cdn.cursors-4u.net/previews/firefly-lantern-cursor-set-firefly-lantern-extra-w-5b76de86-anim-32.avif') 36 36, auto !important;
 }
 
 body {
@@ -19,6 +20,11 @@ body {
     background-attachment: fixed;
     background-size: cover;
 }
+a, input, .btn, textarea, select {
+    color: #e8ece3 !important;
+    cursor: url('https://cdn.cursors-4u.net/previews/firefly-lantern-cursor-set-hand-850b9f27-anim-32.avif') 36 36, auto !important;
+}
+
 
 .pagedoll {
     position: fixed;
@@ -171,7 +177,7 @@ form input[value='Bookmark'] {
 }
 
 .alert {
-    background: #fff;
+    background: #a3ac86;
     color: #e8ece3;
 }
 .alert a {
@@ -358,7 +364,7 @@ span[style="color: #ff0000;"] {
     background: #bcbd8b !important;
 }
 *:has(.featured-lion) #fraSidebarChat {
-    filter: grayscale(100%) sepia(0%) hue-rotate(0deg) saturate(60%) brightness(100%) contrast(100%);
+  filter: sepia(82%) saturate(40%) hue-rotate(42deg) brightness(95%);
 }
 .col-sm-4 {
     display: inline-block !important;
@@ -460,6 +466,69 @@ a[href='/treasure-hunt.php'] img {
 img[src*='logo-full-2.png'] {
     filter: hue-rotate(80deg) saturate(20%) 
 }
+img[src*='unsortedlionsbanner.png'] {
+    content: url('https://static.lioden.com/images/items/Other/greenfools.png');
+    height: 60px;
+    object-fit: contain;
+    padding: 5px;
+}
+img[src*='nestingbanner.png'] {
+    content: url('https://static.lioden.com/images/items/Amusement/nestingbundle.png');
+    height: 60px;
+    object-fit: contain;
+    padding: 5px;
+}
+img[src*='prideoverviewbanner.png'] {
+    content: url('https://static.lioden.com/images/items/Other/app_eyes_reptile.png');
+    height: 60px;
+    object-fit: contain;
+    padding: 5px;
+}
+img[src*='cave'] {
+    content: url('https://static.lioden.com/images/dynamic/backgrounds/blackpanther.png');
+    height: 120px;
+    object-fit: cover;
+}
+img[src*='beetlemound'], img[src*='beetleunsorted'] {
+    content: url('https://static.lioden.com/images/items/Other/shardsmossagate.png');
+    height: 60px !important;
+    width: 130px;
+    object-fit: contain;
+}
+img[src*='den_ancestors'] {
+    content: url('https://static.lioden.com/images/items/Other/app_manemurk.png');
+    height: 50px;
+    object-fit: contain;
+}
+img[src*='den_ancestorsfem'] {
+    content: url('https://static.lioden.com/images/items/Other/app_markmurk.png');
+    height: 50px;
+    object-fit: contain;
+}
+img[src*='den_achievements'] {
+    content: url('https://static.lioden.com/images/items/Other/dustmossagate.png');
+    height: 50px;
+    object-fit: contain;
+}
+img[src*='den_showcase'] {
+    content: url('https://static.lioden.com/images/items/Other/pigmentmossagate.png');
+    height: 50px;
+    object-fit: contain;
+}
+img[src*='den_beetlebook'] {
+    content: url('https://static.lioden.com/images/items/Beetles/NEMESIS_sphodromantisviridis.png');
+    height: 50px;
+    object-fit: contain;
+}
+img[src*='beetle-silver'] {
+    content: url('https://static.lioden.com/images/items/Other/shinygreen.png');
+    height: 20px;
+}
+img[src*='beetle-gold'] {
+    content: url('https://static.lioden.com/images/items/Other/fourleafclover.png');
+    height: 20px;
+}
+
 
 .lionImage img:first-of-type {
     background: #a0c3ca;
