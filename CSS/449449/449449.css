@@ -558,3 +558,66 @@ input[name="togglechat"] {
     margin-left: -7px !important;
     font-size: 10px !important;;
 }
+
+.particle {
+    height: 20px;
+    width: 20px;
+    background: #4d4e3e;
+    border-radius: 100px 0 !important;; 
+    top: -200px;
+    right: 0;
+    position: fixed;
+    z-index: 10000;
+    animation: 8s fall linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    top: -20px;
+    transform: translateX(0px) rotate(-45deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  25% {
+    transform: translateX(-59px) rotate(65deg);
+  }
+  50% {
+    transform: translateX(-128px) rotate(135deg);
+  }
+  70% {
+    opacity: 1;
+  }
+  75% {
+    transform: translateX(-184px) rotate(225deg);
+  }
+  100% {
+    top: 110%;
+    transform: translateX(-300px) rotate(315deg);
+    opacity: 0;
+  }
+}
+
+.particle:nth-child(1)  { top: -1%; right: 4%;  animation: fall 9.5s  ease-in -1.2s  infinite; }
+.particle:nth-child(2)  { top: -1%; right: 18%; animation: fall 12.4s ease-in -8.5s  infinite; }
+.particle:nth-child(3)  { top: -1%; right: 33%; animation: fall 8.6s  ease-in -4.1s  infinite; }
+.particle:nth-child(4)  { top: -1%; right: 52%; animation: fall 13.8s ease-in -11.0s infinite; }
+.particle:nth-child(5)  { top: -1%; right: 71%; animation: fall 10.2s ease-in 2.7s  infinite; }
+.particle:nth-child(6)  { top: -1%; right: 86%; animation: fall 11.7s ease-in 9.4s  infinite; }
+.particle:nth-child(7)  { top: -1%; right: 11%; animation: fall 13.2s ease-in 5.8s  infinite; }
+.particle:nth-child(8)  { top: -1%; right: 27%; animation: fall 8.2s  ease-in 12.1s infinite; }
+.particle:nth-child(9)  { top: -1%; right: 44%; animation: fall 10.9s ease-in 0.6s  infinite; }
+.particle:nth-child(10) { top: -1%; right: 63%; animation: fall 9.1s  ease-in 7.3s  infinite; }
+.particle:nth-child(11) { top: -1%; right: 79%; animation: fall 12.9s ease-in 3.9s  infinite; }
+.particle:nth-child(12) { top: -1%; right: 92%; animation: fall 9.8s  ease-in 10.5s infinite; }
+.particle:nth-child(13) { top: -1%; right: 8%;  animation: fall 11.4s ease-in 6.2s  infinite; }
+.particle:nth-child(14) { top: -1%; right: 22%; animation: fall 8.9s  ease-in -13.2s infinite; }
+.particle:nth-child(15) { top: -1%; right: 39%; animation: fall 13.5s ease-in 1.9s  infinite; }
+.particle:nth-child(16) { top: -1%; right: 57%; animation: fall 8.4s  ease-in -8.9s  infinite; }
+.particle:nth-child(17) { top: -1%; right: 74%; animation: fall 10.5s ease-in -4.8s  infinite; }
+.particle:nth-child(18) { top: -1%; right: 89%; animation: fall 12.1s ease-in -11.6s infinite; }
+.particle:nth-child(19) { top: -1%; right: 15%; animation: fall 9.4s  ease-in 3.1s  infinite; }
+.particle:nth-child(20) { top: -1%; right: 48%; animation: fall 11.9s ease-in 7.8s  infinite; }
+
+
