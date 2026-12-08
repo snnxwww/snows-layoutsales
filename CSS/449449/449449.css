@@ -568,6 +568,7 @@ input[name="togglechat"] {
     right: 0;
     position: fixed;
     z-index: 10000;
+    opacity: 0;
     animation: 8s fall linear infinite;
 }
 
