@@ -1,1 +1,160 @@
+.page-doll {
+    width: 300px;
+    position: fixed;
+    bottom: 5px;
+    left: 10px;
+    z-index: 1;
+}
 
+@media (max-width: 993px) {
+    .page-doll {
+        width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-doll {
+        width: 150px;
+    }
+}
+
+img[src*='logo'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/IMG_1913.png');
+    height: 200px;
+    margin-top: -20px;
+}
+
+#lion_image:after {
+    content: '';
+    height: 340px;
+    width: 340px;
+    position: absolute;
+    background: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/frame.gif');
+    background-size: contain;
+    top: -50px;;
+    left: -50px;
+}
+
+img[src*='unsorted'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(6).webp');
+    height: 80px;
+    object-fit: cover;
+}
+img[src*='nesting'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(7).webp');
+    height: 80px;
+    object-fit: cover;
+}
+img[src*='prideoverview'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(8).webp');
+    height: 80px;
+    object-fit: cover;
+}
+
+#fraCaveList .col-md-4 img {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image.webp') ;
+    height: 120px;
+    object-fit: cover;
+}
+#fraCaveList .col-md-4:nth-child(2) img {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(1).webp');
+    height: 120px;
+    object-fit: cover;
+}
+#fraCaveList .col-md-4:nth-child(3) img {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(2).webp');
+    height: 120px;
+    object-fit: cover;
+}
+
+img[src*='beetleunsorted'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/beetle.webp') ;
+    height: 80px;
+    object-fit: cover;
+    object-position: 0% 100%;
+}
+img[src*='beetlemound'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/beetle.webp') ;
+    height: 80px;
+    object-fit: cover;
+    object-position: 0% 50%;
+}
+
+
+img[src*='den_ancestors'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(3).webp') !important;
+    height: 80px !important;
+    object-fit: cover;
+}
+img[src*='den_ancestorsfem'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(4).webp') !important;
+    height: 80px !important;
+    object-fit: cover;
+}
+img[src*='den_achievements'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(5).webp') !important;
+    height: 80px !important;
+    object-fit: cover;
+    object-position: 0% 100% !important;
+}
+img[src*='den_showcase'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(2).webp') !important;
+    height: 80px !important;
+    object-fit: cover;
+    object-position: 0% 50% !important;
+}
+img[src*='den_beetlebook'] {
+    content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/image%20(1).webp') !important;
+    height: 80px !important;
+    object-fit: cover;
+    object-position: 0% 100% !important;
+}
+
+
+.particle {
+    position: fixed;
+    width: 4px;
+    height: 4px;
+    border-radius: 50px !important;
+    background: #fff;
+    z-index: 100;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #ffffff30, 0 0 0 2px #ffffff40, 0 0 0 4px #ffffff40 !important;
+    transform: rotate(-45deg);
+    animation: shoot 13s linear infinite;
+}
+.particle::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 300px;
+  height: 1px;
+  background: linear-gradient(90deg, #fff, transparent);
+}
+
+@keyframes shoot {
+  0% {
+    transform: rotate(-45deg) translateX(0);
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(-45deg) translateX(-2500px);
+    opacity: 0;
+  }
+}
+.particle:nth-child(1)  { top: -1%; right: 12%; animation: shoot 6.5s linear 10.8s infinite; }
+.particle:nth-child(2)  { top: -1%; right: 45%; animation: shoot 9.1s linear 18.2s infinite; }
+.particle:nth-child(3)  { top: -1%; right: 88%; animation: shoot 8.3s linear 14.5s infinite; }
+.particle:nth-child(4)  { top: -1%; right: 63%; animation: shoot 7.8s linear 16.4s infinite; }
+.particle:nth-child(5)  { top: -1%; right: 27%; animation: shoot 10.5s linear 19.2s infinite; }
+.particle:nth-child(6)  { top: -1%; right: 74%; animation: shoot 8.0s linear 11.1s infinite; }
+.particle:nth-child(7)  { top: -1%; right: 33%; animation: shoot 9.2s linear 12.9s infinite; }
+.particle:nth-child(8)  { top: 5%; right: -1%; animation: shoot 6.5s linear 7.8s infinite; }
+.particle:nth-child(9)  { top: 5%; right: -1%; animation: shoot 4.1s linear 9.2s infinite; }
+.particle:nth-child(10) { top: 40%; right: -1%; animation: shoot 8.3s linear 15.5s infinite; }
+.particle:nth-child(11) { top: 20%; right: -1%; animation: shoot 7.8s linear 7.4s infinite; }
+.particle:nth-child(12) { top: 10%; right: -1%; animation: shoot 11.5s linear 9.2s infinite; }
