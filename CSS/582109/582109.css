@@ -1,3 +1,10 @@
+* {
+    cursor: url('https://cdn.cursors-4u.net/previews/flower-55-65a22207-32.webp') 32 32, auto !important;
+}
+a, input, select, textarea, .btn {
+    cursor: url('https://cdn.cursors-4u.net/previews/flower-55-65a22207-32.webp') 32 32, auto !important;
+}
+
 .page-doll {
     width: 300px;
     position: fixed;
