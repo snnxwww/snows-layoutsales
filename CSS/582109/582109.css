@@ -29,6 +29,7 @@ img[src*='logo'] {
     content: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/IMG_1913.png');
     height: 200px;
     margin-top: -20px;
+    filter: invert(1);
 }
 
 #lion_image:after {
