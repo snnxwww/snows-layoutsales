@@ -1,0 +1,3 @@
+<link rel="stylesheet" href="https://snnxwww.github.io/snows-layoutsales/CSS/582109/582109.css" />
+
+<div class="page"><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div></div>
