@@ -1,0 +1,7 @@
+.hscroll {
+	display: flex;     
+	overflow-x: auto;  
+	overflow-y: hidden;
+	align-items: center !important;
+	gap: 10px;
+}
