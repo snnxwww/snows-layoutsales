@@ -32,6 +32,9 @@ img[src*='logo'] {
     filter: invert(1);
 }
 
+#lion_image {
+    postion: relative !important;
+}
 #lion_image:after {
     content: '';
     height: 340px;
