@@ -32,7 +32,7 @@ img[src*='logo'] {
     filter: invert(1);
 }
 
-#lion_image {
+#lion_image, #about .right, #about {
     postion: relative !important;
 }
 #lion_image:after {
