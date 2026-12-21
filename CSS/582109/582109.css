@@ -36,7 +36,7 @@ img[src*='logo'] {
     postion: relative !important;
 }
 
-#lion_image > div:after {
+div#lion_image:after {
     content: '';
     height: 340px;
     width: 340px;
@@ -45,7 +45,7 @@ img[src*='logo'] {
     background-size: contain;
     top: -50px;;
     left: -50px;
-    
+    z-index: 999;
 }
 
 img[src*='unsorted'] {
