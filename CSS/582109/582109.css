@@ -43,9 +43,7 @@ div#lion_image:after {
     position: absolute;
     background: url('https://snnxwww.github.io/snows-layoutsales/CSS/582109/frame.gif');
     background-size: contain;
-    top: -50px;;
-    left: -50px;
-    z-index: 999;
+    transform: translateX(-150px) translateY(-250px);
 }
 
 img[src*='unsorted'] {
