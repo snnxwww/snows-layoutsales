@@ -32,10 +32,11 @@ img[src*='logo'] {
     filter: invert(1);
 }
 
-#lion_image, #about .right, #about {
+#lion_image {
     postion: relative !important;
 }
-#lion_image:after {
+
+#lion_image > div:after {
     content: '';
     height: 340px;
     width: 340px;
@@ -44,6 +45,7 @@ img[src*='logo'] {
     background-size: contain;
     top: -50px;;
     left: -50px;
+    
 }
 
 img[src*='unsorted'] {
